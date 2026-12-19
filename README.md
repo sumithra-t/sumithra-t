@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210&section=header&text=Tappeta%20Sumithra&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Java%20%26%20Modern%20Web%20Technologies&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Tappeta Sumithra Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210&section=header&text=Tappeta%20Sumithra&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Java%20%26amp%3B%20Modern%20Web%20Technologies&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Tappeta Sumithra Banner" />
 
   <br />
 
@@ -8,38 +8,28 @@
 
 <br />
 
-<table>
-  <tr>
-    <td align="center" width="240">
-      <img src="./assets/profile.png" width="185" alt="Tappeta Sumithra" />
-      <br /><br />
-      <a href="https://github.com/sumithra-t">
-        <img src="https://komarev.com/ghpvc/?username=sumithra-t&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-      </a>
-    </td>
-    <td>
-      <h3>👋 Hey there! I'm Tappeta Sumithra</h3>
-      <p>
-        I'm a passionate <b>Full Stack Developer</b> focused on building clean, responsive web interfaces and structured, database-backed applications.
-      </p>
-      <ul>
-        <li>🔭 Building web &amp; full-stack projects with <b>React, Node.js, Java, MySQL &amp; MongoDB</b></li>
-        <li>💻 Experienced in layered <b>Java + JDBC + MySQL</b> architecture &amp; <b>OOP</b> design</li>
-        <li>🎨 Designing responsive interfaces using <b>HTML5, CSS3, Tailwind CSS &amp; Bootstrap</b></li>
-        <li>🌱 Exploring scalable <b>REST APIs</b>, modern frontend workflows &amp; system design</li>
-        <li>🤝 Open to collaborating on <b>Full Stack &amp; Frontend Web Development</b> projects</li>
-      </ul>
-      <p>
-        <a href="https://www.linkedin.com/in/tappeta-sumithra">
-          <img src="https://img.shields.io/badge/LinkedIn-Tappeta_Sumithra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="https://github.com/sumithra-t">
-          <img src="https://img.shields.io/badge/GitHub-@sumithra--t-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<h3>👋 Hey there! I'm Tappeta Sumithra</h3>
+<p>
+  I'm a passionate <b>Full Stack Developer</b> focused on building clean, responsive web interfaces and structured, database-backed applications.
+</p>
+<ul>
+  <li>🔭 Building web &amp; full-stack projects with <b>React, Node.js, Java, MySQL &amp; MongoDB</b></li>
+  <li>💻 Experienced in layered <b>Java + JDBC + MySQL</b> architecture &amp; <b>OOP</b> design</li>
+  <li>🎨 Designing responsive interfaces using <b>HTML5, CSS3, Tailwind CSS &amp; Bootstrap</b></li>
+  <li>🌱 Exploring scalable <b>REST APIs</b>, modern frontend workflows &amp; system design</li>
+  <li>🤝 Open to collaborating on <b>Full Stack &amp; Frontend Web Development</b> projects</li>
+</ul>
+<p>
+  <a href="https://github.com/sumithra-t">
+    <img src="https://komarev.com/ghpvc/?username=sumithra-t&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  </a>
+  <a href="https://www.linkedin.com/in/tappeta-sumithra">
+    <img src="https://img.shields.io/badge/LinkedIn-Tappeta_Sumithra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/sumithra-t">
+    <img src="https://img.shields.io/badge/GitHub-@sumithra--t-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
